@@ -95,10 +95,10 @@ I like systems that are clear, secure and easy to maintain, from REST APIs and a
 <details>
 <summary><sub>all repositories (62)</sub></summary>
 
+- [bloom-mobile-app](https://github.com/JoaoVictorAAbreu-Dev/bloom-mobile-app) — Mobile application project focused on a clean, modern product experience. · `Kotlin`
 - [pulse-linux-monitor](https://github.com/JoaoVictorAAbreu-Dev/pulse-linux-monitor) — Monitor Linux em Rust com painel de agentes de IA e interface · `Rust`
 - [sonora-music-app](https://github.com/JoaoVictorAAbreu-Dev/sonora-music-app) — `TypeScript`
 - [gs-2026-cpad](https://github.com/JoaoVictorAAbreu-Dev/gs-2026-cpad) — Global Solution FIAP 2026.2 — Cross-Platform Application Development · `Dart`
-- [bloom-mobile-app](https://github.com/JoaoVictorAAbreu-Dev/bloom-mobile-app) — Mobile application project focused on a clean, modern product experience. · `Kotlin`
 - [FIA-GS2-POO](https://github.com/JoaoVictorAAbreu-Dev/FIA-GS2-POO) — `Java`
 - [gs-2026-dsa](https://github.com/JoaoVictorAAbreu-Dev/gs-2026-dsa) — Global Solution FIAP 2026.2 — Data Science and Analytics · `Jupyter Notebook`
 - [gs2-smart-city-edge](https://github.com/JoaoVictorAAbreu-Dev/gs2-smart-city-edge) — `C++`

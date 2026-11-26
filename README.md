@@ -93,8 +93,9 @@ I like systems that are clear, secure and easy to maintain, from REST APIs and a
 </table>
 
 <details>
-<summary><sub>all repositories (62)</sub></summary>
+<summary><sub>all repositories (63)</sub></summary>
 
+- [github-achievements-lab](https://github.com/JoaoVictorAAbreu-Dev/github-achievements-lab) — Laboratório de estudo do fluxo de Issues e Pull Requests
 - [bloom-mobile-app](https://github.com/JoaoVictorAAbreu-Dev/bloom-mobile-app) — Mobile application project focused on a clean, modern product experience. · `Kotlin`
 - [pulse-linux-monitor](https://github.com/JoaoVictorAAbreu-Dev/pulse-linux-monitor) — Monitor Linux em Rust com painel de agentes de IA e interface · `Rust`
 - [sonora-music-app](https://github.com/JoaoVictorAAbreu-Dev/sonora-music-app) — `TypeScript`

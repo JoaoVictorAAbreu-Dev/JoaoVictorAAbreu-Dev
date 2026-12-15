@@ -95,8 +95,8 @@ I like systems that are clear, secure and easy to maintain, from REST APIs and a
 <details>
 <summary><sub>all repositories (63)</sub></summary>
 
-- [ConciliaPay](https://github.com/JoaoVictorAAbreu-Dev/ConciliaPay) — Conciliação de pagamentos Pix e Boleto em Java 21: cruza cobranças com o extrato bancário e aponta divergências, atrasos e pendências. · `Java`
 - [bloom-mobile-app](https://github.com/JoaoVictorAAbreu-Dev/bloom-mobile-app) — Mobile application project focused on a clean, modern product experience. · `Kotlin`
+- [ConciliaPay](https://github.com/JoaoVictorAAbreu-Dev/ConciliaPay) — Conciliação de pagamentos Pix e Boleto em Java 21: cruza cobranças com o extrato bancário e aponta divergências, atrasos e pendências. · `Java`
 - [pulse-linux-monitor](https://github.com/JoaoVictorAAbreu-Dev/pulse-linux-monitor) — Monitor Linux em Rust com painel de agentes de IA e interface · `Rust`
 - [sonora-music-app](https://github.com/JoaoVictorAAbreu-Dev/sonora-music-app) — `TypeScript`
 - [gs-2026-cpad](https://github.com/JoaoVictorAAbreu-Dev/gs-2026-cpad) — Global Solution FIAP 2026.2 — Cross-Platform Application Development · `Dart`
